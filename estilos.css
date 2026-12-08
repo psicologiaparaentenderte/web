@@ -1,21 +1,21 @@
 /* Psicología para entenderte — hoja de estilos única para todo el sitio (web_v1) */
 :root {
-  --tinta: #1f1b3a;
-  --tinta-suave: #4a4668;
-  --fondo: #fbfaff;
+  --tinta: #1f4f57;
+  --tinta-suave: #4c6668;
+  --fondo: #fbf6ee;
   --papel: #ffffff;
-  --violeta: #5b3df5;
-  --violeta-claro: #ece8ff;
-  --coral: #ff6b8b;
-  --coral-claro: #ffe3ea;
-  --menta: #17a88d;
-  --menta-claro: #d9f5ef;
-  --sol: #ffd166;
-  --sol-claro: #fff3d1;
-  --cielo-claro: #e2efff;
+  --violeta: #2f6e77;        /* azul petróleo principal */
+  --violeta-claro: #e2eeee;
+  --coral: #c8693a;          /* terracota */
+  --coral-claro: #f9e4d6;
+  --menta: #8d9c6c;          /* verde oliva */
+  --menta-claro: #ebefdf;
+  --sol: #e0893a;            /* naranja del arco */
+  --sol-claro: #fcefdc;
+  --cielo-claro: #e6eef0;
   --ancho: 1120px;
-  --display: "Bricolage Grotesque", "Trebuchet MS", system-ui, sans-serif;
-  --texto: "Instrument Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --display: "Fira Sans", "Segoe UI", system-ui, sans-serif;
+  --texto: "Fira Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
 * { box-sizing: border-box; }
@@ -180,11 +180,10 @@ mark.pend {
 }
 
 /* Fuentes alojadas en la propia web (sin llamadas a Google: mejor para la privacidad) */
-@font-face { font-family: "Bricolage Grotesque"; font-weight: 600; font-display: swap; src: url("fuentes/bricolage-grotesque-latin-600-normal.woff2") format("woff2"); }
-@font-face { font-family: "Bricolage Grotesque"; font-weight: 700; font-display: swap; src: url("fuentes/bricolage-grotesque-latin-700-normal.woff2") format("woff2"); }
-@font-face { font-family: "Instrument Sans"; font-weight: 400; font-display: swap; src: url("fuentes/instrument-sans-latin-400-normal.woff2") format("woff2"); }
-@font-face { font-family: "Instrument Sans"; font-weight: 500; font-display: swap; src: url("fuentes/instrument-sans-latin-500-normal.woff2") format("woff2"); }
-@font-face { font-family: "Instrument Sans"; font-weight: 600; font-display: swap; src: url("fuentes/instrument-sans-latin-600-normal.woff2") format("woff2"); }
+@font-face { font-family: "Fira Sans"; font-weight: 400; font-style: normal; font-display: swap; src: url("fuentes/fira-sans-latin-400-normal.woff2") format("woff2"); }
+@font-face { font-family: "Fira Sans"; font-weight: 400; font-style: italic; font-display: swap; src: url("fuentes/fira-sans-latin-400-italic.woff2") format("woff2"); }
+@font-face { font-family: "Fira Sans"; font-weight: 500; font-style: normal; font-display: swap; src: url("fuentes/fira-sans-latin-500-normal.woff2") format("woff2"); }
+@font-face { font-family: "Fira Sans"; font-weight: 600 700; font-style: normal; font-display: swap; src: url("fuentes/fira-sans-latin-600-normal.woff2") format("woff2"); }
 
 /* Marca */
 .marca img { height: 52px; width: auto; display: block; }
@@ -199,3 +198,30 @@ mark.pend {
 @media (max-width: 820px) { .simbolo { max-width: 260px; order: -1; } .marca img { height: 38px; } }
 .vias a { overflow-wrap: anywhere; }
 .vias li { min-width: 0; }
+
+/* ---- Estilo de la marca (logo: petróleo, oliva y terracota) ---- */
+h1, h2, h3 { font-weight: 600; letter-spacing: -0.01em; }
+.portada h1 .psico { color: var(--tinta); }
+.portada h1 .para { color: var(--menta); font-weight: 500; }
+.portada h1 .entenderte { color: var(--coral); }
+.portada .eslogan { font-style: italic; font-size: clamp(1.25rem, 2.4vw, 1.6rem); color: var(--tinta); margin: 0.8rem 0 0; max-width: none; }
+.portada .lema { font-weight: 500; color: var(--tinta); }
+.simbolo { max-width: 440px; height: auto; }
+.antetitulo { color: var(--coral); }
+.boton:hover { background: var(--coral); border-color: var(--coral); }
+.cita::before { color: var(--coral); }
+.garantias li::before { background: var(--sol); }
+.fondo-violeta .entrada { color: #d5e7e8; }
+.pasos li::before { color: #f3b27a; }
+.pasos p { color: #e3f0f0; }
+.urgencias { background: #f4d3a8; }
+.panel.genero { background: #f3ebdf; }
+.condiciones li { border-color: #eadfcf; }
+.tarifas th, .tarifas td { border-bottom-color: #eadfcf; }
+.marca img { height: 56px; }
+@media (max-width: 820px) { .marca img { height: 44px; } .simbolo { max-width: 240px; } }
+.firma img { height: 64px; }
+.pie .marca-pie img { height: 48px; }
+.portada h1 { font-size: clamp(2.4rem, 5.6vw, 4.6rem); }
+.portada h1 > span + span { white-space: nowrap; }
+.portada h1 span span { display: inline; }
